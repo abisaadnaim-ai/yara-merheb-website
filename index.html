@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-dir="b">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yara Merheb, Clinical Psychologist</title>
+<meta name="description" content="Yara Merheb, licensed clinical psychologist and psycho-oncologist in Doha, offering Existential Analysis therapy online in English, Arabic and French. 11 years of practice. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: grounded, quiet, human; earth tones, no bright accent, generous air.
+   IDEA: the Qatari desert at dusk under a lone ghaf tree, the national tree that survives by rooting deep: shelter and resilience.
+   PICTURE: arched window onto layered dunes, a low pale sun and a ghaf tree, all in clay, sand and olive.
+   COLOUR and TYPE: olive dominant, clay brown support, sage detail on stone; Cormorant Garamond titles, Karla body.
+   LAYOUT: editorial rather than card grid: hairline-ruled lists, an olive band, square-cornered buttons, form in one column. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ece7dd,#1d1f18);--paper:light-dark(#f6f2ea,#25281f);--ink:light-dark(#2a2a22,#ece6da);--mute:light-dark(#5e5a4c,#b3ab98);
+--olive:light-dark(#3f4a32,#2c3423);--clay:light-dark(#7a5a43,#c4a084);--sage:light-dark(#9aa384,#7d876a);--line:light-dark(#cfc6b5,#3d4033)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;text-wrap:balance;margin:0 0 .45em}
+h1{font-size:clamp(44px,6.4vw,68px);letter-spacing:-.01em}h2{font-size:clamp(34px,4.4vw,50px)}h3{font-size:26px;line-height:1.2;font-weight:600}
+p{margin:0 0 1em;max-width:64ch}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(52px,7vw,110px) max(5vw,18px)}
+.lead{font-size:19px;color:var(--mute)}
+.ph{font-style:italic;color:var(--clay);text-decoration:underline dotted;text-underline-offset:3px;font-size:.92em}
+/* header */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding:12px max(5vw,18px);max-width:1280px;margin:0 auto}
+.brand{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;text-decoration:none;margin-inline-end:auto;line-height:1.1}
+.brand small{display:block;font:500 13px Karla,sans-serif;color:var(--mute);letter-spacing:.02em}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:15px;padding:10px 0;display:inline-block;border-bottom:1px solid transparent}
+.nav ul a:hover{border-color:var(--clay)}
+.lang{font:500 14px Karla;border:0;background:none;color:var(--mute);padding:8px 0;min-height:40px;cursor:not-allowed}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 26px;border-radius:3px;background:var(--olive);color:#f3efe6;font:700 16px Karla;text-decoration:none;border:1px solid var(--olive);cursor:pointer}
+.btn:hover{background:color-mix(in srgb,var(--olive) 85%,#000)}
+.btn.ghost{background:none;color:var(--ink);border-color:var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 0;margin-top:34px;padding:0;list-style:none;color:var(--mute);font-size:15px}
+.facts li:not(:last-child)::after{content:"/";margin:0 14px;color:var(--line)}
+.arch{aspect-ratio:4/5;max-height:620px;width:100%;justify-self:end}
+.arch svg{width:100%;height:100%;display:block}
+.sun{animation:rise 5s ease-out both}
+@keyframes rise{from{transform:translateY(30px);opacity:.2}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.sun{animation:none}html{scroll-behavior:auto}}
+/* about */
+.paper{background:var(--paper)}
+.two{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px);align-items:start}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 0 0;background:var(--sage);display:grid;place-items:end center;color:#2a2a22;font-size:14px;text-align:center;padding:24px;opacity:.85}
+dl.creds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 32px;margin:28px 0 0}
+.creds div{border-top:1px solid var(--line);padding:14px 0}
+.creds dt{font-size:13px;color:var(--mute);letter-spacing:.02em}.creds dd{margin:2px 0 0}
+/* services */
+.svcs{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(24px,5vw,72px)}
+.svcs li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:18px;border-top:1px solid var(--line);padding:26px 0}
+.svcs svg{width:40px;height:40px;color:var(--clay)}
+.svcs h3{margin-bottom:.25em}.svcs p{color:var(--mute);margin:0;font-size:16px}
+/* approach */
+.deep{background:var(--olive);color:#efeadf}
+.deep .lead{color:#c9c7b2}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:44px 0 0;padding:0;list-style:none;position:relative}
+.steps li{padding-top:30px;position:relative}
+.steps li::before{content:"";position:absolute;top:0;left:0;width:13px;height:13px;border-radius:50%;background:#c9b48f}
+.steps::before{content:"";position:absolute;top:6px;left:0;right:0;height:1px;background:rgba(239,234,223,.25)}
+.steps h3{color:#f3efe6}.steps p{color:#c9c7b2;font-size:16px}
+.values{margin-top:40px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px;color:#dcd5c2}
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,80px)}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;font-size:18px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:28px;font-weight:400;color:var(--clay)}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute)}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.info{list-style:none;padding:0;margin:24px 0 28px}
+.info li{border-top:1px solid var(--line);padding:12px 0}
+.info b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+form{background:var(--bg);border-top:3px solid var(--olive);padding:clamp(20px,3vw,36px);display:grid;gap:16px}
+label{font-weight:500;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Karla;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--mute)}
+.check input{width:20px;height:20px;min-height:0;margin-top:3px;flex:none;accent-color:var(--olive)}
+.note{font-size:13px;color:var(--mute);margin:0}
+.ok{display:none;background:var(--paper);border-left:3px solid var(--sage);padding:14px 16px;font-size:15px}
+.ok.show{display:block}
+.crisis{margin-top:28px;padding:16px 0 0;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+footer{background:#2a2a22;color:#b3ab98;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+/* floating whatsapp */
+.wa-float{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:9;display:flex;align-items:center;gap:10px;background:var(--olive);color:#f3efe6;text-decoration:none;font:700 15px Karla;padding:12px 18px 12px 14px;border-radius:40px;box-shadow:0 10px 30px rgba(30,30,20,.28)}
+.wa-float svg{width:26px;height:26px}
+@media(max-width:860px){.hero,.two,.contact,.faq{grid-template-columns:minmax(0,1fr)}.arch{justify-self:center;max-width:420px;order:-1}.portrait{max-width:280px}.svcs{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.lang{order:1}.nav ul{order:2;width:100%;gap:2px 18px}.row,dl.creds,.steps{grid-template-columns:minmax(0,1fr)}.arch{max-width:300px}.wa-float span{display:none}.wa-float{padding:14px}}
+.wa-card{background:var(--paper);border-top:3px solid var(--olive);padding:clamp(22px,3vw,40px)}
+.wa-big{width:44px;height:44px;color:var(--olive);margin-bottom:12px}
+.wa-card blockquote{margin:0 0 22px;padding:12px 16px;border-left:3px solid var(--sage);background:var(--bg);font-style:italic;color:var(--mute)}
+@media(min-width:861px){.svcs + .note{margin-top:18px}}
+.tx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(24px,5vw,72px);margin-top:36px}
+.tx h3{margin:8px 0 6px}
+.tl{list-style:none;margin:0 0 28px;padding:0}
+.tl li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;border-top:1px solid var(--line);padding:14px 0}
+.tl .d{font-size:14px;color:var(--clay);white-space:nowrap;padding-top:2px}
+.tl b{display:block;font-weight:700}.tl div span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.tx{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.q{margin:36px 0 0;max-width:46ch;font-family:"Cormorant Garamond",serif;font-size:clamp(24px,2.6vw,32px);line-height:1.25;color:#f3efe6}
+.q cite{display:block;margin-top:10px;font:500 14px Karla;font-style:normal;color:#c9c7b2}
+/* ---------- SAMPLE: olive directions + motion ---------- */
+:root{--sky1:#8e967a;--sky2:#cbbfa3;--sky3:#e6d9bf;--hero:var(--bg);--heroInk:var(--ink);--heroMute:var(--mute);--ease:cubic-bezier(.2,.7,.2,1)}
+html[data-dir]{transition:background-color .8s}
+body,header,.band,.svcs li,.btn,form,.wa-card,.portrait{transition:background-color .8s var(--ease),color .8s var(--ease),border-color .8s}
+/* A: Olive grove — deep olive hero, olive-tinted light pages */
+html[data-dir=a]{color-scheme:light;--bg:#eef0e3;--paper:#e3e8d3;--ink:#232a1a;--mute:#56604a;--olive:#3f4a32;--clay:#6b7a45;--sage:#a6b285;--line:#c6cdb2;
+  --hero:#3f4a32;--heroInk:#f1eee2;--heroMute:#cdd2b8;--sky1:#6f7a55;--sky2:#b9bb94;--sky3:#e2dcbc}
+/* B: Sage light — airy, olive type, sections melt into each other */
+html[data-dir=b]{color-scheme:light;--bg:#f2f3ea;--paper:#e7ebdb;--ink:#2c3520;--mute:#5c6650;--olive:#55633f;--clay:#7b8a55;--sage:#b5bf98;--line:#cfd5bf;
+  --hero:transparent;--sky1:#a7b28a;--sky2:#d8d9bb;--sky3:#eeead4}
+html[data-dir=b] .band{background:transparent!important}
+html[data-dir=b] .deep{color:var(--ink)}
+html[data-dir=b] .deep .lead,html[data-dir=b] .steps p,html[data-dir=b] .q cite{color:var(--mute)}
+html[data-dir=b] .steps h3,html[data-dir=b] .q,html[data-dir=b] .values{color:var(--ink)}
+html[data-dir=b] .steps::before{background:var(--line)}html[data-dir=b] .steps li::before{background:var(--olive)}
+/* C: Night olive — immersive dark, glowing light */
+html[data-dir=c]{color-scheme:dark;--bg:#1c2116;--paper:#232a1c;--ink:#ece9db;--mute:#b4b99f;--olive:#9aa874;--clay:#c9bd8f;--sage:#6f7c52;--line:#394230;
+  --hero:#161a11;--heroInk:#efecdf;--heroMute:#b4b99f;--sky1:#2c3622;--sky2:#5d6343;--sky3:#a49a72}
+html[data-dir=c] .btn{color:#1c2116}html[data-dir=c] .btn.ghost{color:var(--ink)}
+html[data-dir=c] .deep{background:#2a3220}
+html[data-dir=c] footer{background:#12150e}
+html[data-dir=c] .wa-float{color:#1c2116}
+html[data-dir=c] .portrait{color:#1c2116}
+/* hero colours per direction */
+.hero-band{background:var(--hero);color:var(--heroInk)}
+.hero-band .lead,.hero-band .facts{color:var(--heroMute)}
+html[data-dir=a] .hero-band .btn{background:#e6e0c8;border-color:#e6e0c8;color:#2c3423}
+html[data-dir=a] .hero-band .btn.ghost{background:none;color:#f1eee2;border-color:rgba(241,238,226,.6)}
+html[data-dir=a] header,html[data-dir=c] header{background:color-mix(in srgb,var(--hero) 88%,transparent);color:var(--heroInk);border-color:rgba(255,255,255,.12)}
+html[data-dir=a] .brand small,html[data-dir=c] .brand small,html[data-dir=a] .lang,html[data-dir=c] .lang{color:var(--heroMute)}
+/* header shrink + progress */
+header{transition:padding .4s var(--ease),box-shadow .4s,background-color .8s}
+header .nav{transition:padding .4s var(--ease)}
+body.scrolled header{box-shadow:0 8px 30px rgba(20,25,10,.12)}
+body.scrolled header .nav{padding-top:6px;padding-bottom:6px}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--clay);transform-origin:0 50%;transform:scaleX(0);z-index:20}
+.nav ul a{position:relative;border:0!important}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:0 50%;transition:transform .45s var(--ease)}
+.nav ul a:hover::after,.nav ul a.on::after{transform:scaleX(1)}
+/* hero entrance */
+h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+h1 .w>span{display:inline-block;transform:translateY(105%);animation:up 1s var(--ease) forwards;animation-delay:calc(var(--i)*70ms + .15s)}
+@keyframes up{to{transform:none}}
+.hero .lead,.hero .acts,.hero .facts{opacity:0;animation:fade 1s var(--ease) forwards}
+.hero .lead{animation-delay:.7s}.hero .acts{animation-delay:.85s}.hero .facts{animation-delay:1s}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.arch{clip-path:inset(100% 0 0 0 round 50% 50% 0 0);animation:unveil 1.6s .2s var(--ease) forwards}
+@keyframes unveil{to{clip-path:inset(0 0 0 0 round 50% 50% 0 0)}}
+.canopy{transform-box:fill-box;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.px{will-change:transform}
+/* scroll reveal */
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--k,0)*90ms)}
+.rv.in{opacity:1;transform:none}
+.portrait.rv{transform:scale(.94);filter:blur(6px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease),filter 1.2s}
+.portrait.rv.in{transform:none;filter:none}
+/* approach line draws */
+.steps::before{transform:scaleX(0);transform-origin:0 50%;transition:transform 1.6s var(--ease)}
+.steps.in::before{transform:scaleX(1)}
+.steps li::before{transform:scale(0);transition:transform .6s var(--ease);transition-delay:calc(var(--k,0)*250ms + .3s)}
+.steps.in li::before{transform:scale(1)}
+/* hover micro-interactions */
+.btn{position:relative;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s,background-color .8s,color .8s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(30,40,15,.22)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease)}
+.btn:hover::after{transform:translateX(120%)}
+.svcs li{position:relative;padding-inline:14px;margin-inline:-14px;border-radius:4px}
+.svcs li::before{content:"";position:absolute;inset:0;background:var(--paper);border-radius:4px;transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease);z-index:-1}
+html[data-dir=b] .svcs li::before{background:#fff}
+.svcs li{isolation:isolate}.svcs li:hover::before{transform:scaleX(1)}
+.svcs svg{transition:transform .6s var(--ease),color .4s}
+.svcs li:hover svg{transform:rotate(-8deg) scale(1.12);color:var(--olive)}
+.tl li{transition:padding .4s var(--ease)}
+.tl li:hover{padding-inline-start:8px}.tl li:hover .d{color:var(--olive)}
+details[open] p{animation:fade .5s var(--ease)}
+summary::after{transition:transform .4s var(--ease)}details[open] summary::after{transform:rotate(180deg)}
+.wa-float{transition:transform .35s var(--ease)}
+.wa-float:hover{transform:translateY(-3px) scale(1.04)}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--olive);animation:ring 3.2s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(1.35);opacity:0}}
+/* cursor glow in hero (direction C) */
+.glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:1;opacity:0;background:radial-gradient(circle,rgba(214,200,150,.16),transparent 65%);transition:opacity .6s}
+html[data-dir=c] body.inhero .glow{opacity:1}
+/* sample panel */
+.dirs{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;background:#fbfaf5;color:#232a1a;border:1px solid #d8dccb;border-radius:14px;box-shadow:0 16px 40px rgba(20,25,10,.22);padding:12px;width:min(340px,calc(100vw - 110px));font:14px/1.4 Karla,sans-serif}
+.dirs p{margin:0 4px 8px;font-weight:700}.dirs small{display:block;font-weight:400;color:#5c6650}
+.dirs .opts{display:grid;gap:6px}
+.dirs button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:6px 10px;border:1px solid #d8dccb;border-radius:10px;background:#fff;font:500 14px Karla;color:#232a1a;cursor:pointer;text-align:start}
+.dirs button[aria-pressed=true]{border-color:#3f4a32;box-shadow:inset 0 0 0 1px #3f4a32;background:#eef0e3}
+.dirs i{display:flex;flex:none;width:44px;height:22px;border-radius:6px;overflow:hidden}.dirs i b{flex:1}
+.dirs .x{position:absolute;top:6px;right:8px;width:32px;height:32px;min-height:0;padding:0;justify-content:center;border:0;background:none;font-size:18px}
+.dirs.min .opts,.dirs.min small{display:none}.dirs.min{width:auto}.dirs.min p{margin:4px 40px 4px 4px}
+@media(max-width:600px){.dirs{bottom:max(12px,env(safe-area-inset-bottom));left:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.hero .lead,.hero .acts,.hero .facts{opacity:1!important;transform:none!important;filter:none!important}h1 .w>span{transform:none!important}.arch{clip-path:none!important}.steps::before,.steps li::before{transform:none!important}}
+html[data-dir=a]{--h1a:#c2bf93;--h1b:#a3a473;--h2a:#7f8a58;--h2b:#626d41;--h3a:#465331;--h3b:#2f3820}
+html[data-dir=b]{--h1a:#d6d6b0;--h1b:#bcc095;--h2a:#9aa66f;--h2b:#7d8a55;--h3a:#5d6b40;--h3b:#45512e}
+html[data-dir=c]{--h1a:#8a8a62;--h1b:#6c7049;--h2a:#4f5a35;--h2b:#3b4528;--h3a:#262e1a;--h3b:#171c10}
+@media(max-width:600px){.nav ul a{padding:6px 0}}
+/* page-style transition between menu tabs */
+.veil{position:fixed;inset:0;z-index:40;pointer-events:none;display:grid;place-items:center;background:var(--olive);color:#f1f0e6;visibility:hidden}
+.veil span{font-family:"Cormorant Garamond",serif;font-size:clamp(40px,7vw,84px);opacity:0}
+.replay .rv{transition:none!important;opacity:0!important;transform:translateY(30px)!important}
+.replay .steps::before{transition:none!important;transform:scaleX(0)!important}
+.replay .steps li::before{transition:none!important;transform:scale(0)!important}
+html{scroll-behavior:auto!important}
+.portrait.has-img{padding:0;overflow:hidden;opacity:1;background:#c8cfb0}.portrait.has-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+</style>
+</head>
+<body>
+<div class="prog" aria-hidden="true"></div><div class="veil" aria-hidden="true"><span></span></div><div class="glow" aria-hidden="true"></div>
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top">Yara Merheb<small>Clinical psychologist · Existential analysis</small></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#training">Experience</a></li>
+      <li><a href="#services">How I help</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Book</a></li>
+    </ul>
+    <button class="lang" type="button" title="Arabic version coming soon" aria-disabled="true">العربية (soon)</button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="band hero-band" id="home">
+  <div class="wrap hero">
+    <div>
+      <h1>Room to make sense of your life, and to choose how you live it</h1>
+      <p class="lead">I'm Yara Merheb, a licensed clinical psychologist and psycho-oncologist based in Doha, with 11 years of practice. Grounded in Existential Analysis and Logotherapy, I help adults face anxiety, trauma, illness and questions of meaning. Sessions are online, in English, Arabic or French.</p>
+      <div class="acts">
+        <a class="btn" data-wa href="#contact" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-i"/></svg>Book on WhatsApp</a>
+        <a class="btn ghost" href="#approach">How I work</a>
+      </div>
+      <ul class="facts">
+        <li>Licensed clinical psychologist</li>
+        <li><span class="count" data-to="11">11</span> years of practice</li>
+        <li>Online sessions</li>
+        <li>English · العربية · Français</li>
+      </ul>
+    </div>
+    <div class="arch" aria-hidden="true">
+      <svg viewBox="0 0 400 500">
+        <defs>
+          <clipPath id="a"><path d="M0 500V200C0 90 90 0 200 0S400 90 400 200V500Z"/></clipPath>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset=".55" style="stop-color:var(--sky2)"/><stop offset="1" style="stop-color:var(--sky3)"/></linearGradient>
+          <linearGradient id="d1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--h1a)"/><stop offset="1" style="stop-color:var(--h1b)"/></linearGradient>
+          <linearGradient id="d2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--h2a)"/><stop offset="1" style="stop-color:var(--h2b)"/></linearGradient>
+          <linearGradient id="d3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--h3a)"/><stop offset="1" style="stop-color:var(--h3b)"/></linearGradient>
+          <radialGradient id="glow"><stop offset="0" stop-color="#f6ecd8"/><stop offset=".4" stop-color="#efe1c4" stop-opacity=".6"/><stop offset="1" stop-color="#efe1c4" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g clip-path="url(#a)">
+          <rect width="400" height="500" fill="url(#sky)"/>
+          <g class="sun"><g class="px" data-s="-.06"><circle cx="150" cy="300" r="130" fill="url(#glow)"/><circle cx="150" cy="300" r="34" fill="#f4ead6"/></g></g>
+          <path class="px" data-s=".05" d="M0 318C70 290 130 300 200 310S330 300 400 284V500H0Z" fill="url(#d1)"/>
+          <path class="px" data-s=".1" d="M0 360C60 344 120 330 190 352S320 372 400 340V500H0Z" fill="url(#d2)"/>
+          <path d="M240 352c18-3 40-1 60 4" stroke="#c7a885" stroke-width="1.5" fill="none" opacity=".6"/>
+          <g class="px" data-s=".1"><g transform="translate(296 348)">
+            <path d="M-3 0C-2-26-6-46 0-70M2 0C4-30 10-44 20-62M0-40C-12-52-24-56-34-60" stroke="#3e2f24" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <g class="canopy"><g fill="#4a5236"><ellipse cx="-4" cy="-84" rx="58" ry="20"/><ellipse cx="22" cy="-72" rx="40" ry="14"/><ellipse cx="-36" cy="-66" rx="30" ry="11"/></g>
+            <g fill="#5e6a45"><ellipse cx="-10" cy="-92" rx="40" ry="11"/><ellipse cx="26" cy="-80" rx="24" ry="7"/></g></g>
+            <ellipse cx="0" cy="4" rx="46" ry="5" fill="#5f4634" opacity=".5"/>
+          </g>
+          </g>
+          <path class="px" data-s=".17" d="M0 420C90 396 170 430 250 414S350 400 400 410V500H0Z" fill="url(#d3)"/>
+          <path d="M40 452c40-8 90-6 130 2M210 470c40-6 80-4 120 4" stroke="#6b513d" stroke-width="1.5" fill="none"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="about">
+  <div class="wrap two">
+    <div class="portrait has-img"><img src="portrait.jpg" alt="Portrait of Yara Merheb, clinical psychologist" width="560" height="700"></div>
+    <div>
+      <h2>About Yara</h2>
+      <p class="lead">Some struggles aren't problems to fix so much as questions to live with: who am I becoming, what matters to me, how do I carry loss, freedom or uncertainty? That is the ground I work on.</p>
+      <p>I'm a licensed clinical psychologist and psycho-oncologist, trained at the Holy Spirit University of Kaslik (USEK) and the University of Fribourg, with 11 years of practical experience. My work is rooted in Existential Analysis and Logotherapy, which I have studied for three years at the Center for Existential Analysis and Logotherapy (CEAL). I also draw on CBT, ACT and trauma-focused therapy, and I have supported refugees, survivors of the Beirut blast, people living with cancer, and students. I offer a steady, unhurried space where you are met as a whole person rather than a diagnosis, and where we look together at your choices, your relationships and what gives your life meaning.</p>
+      <p>I see clients online, which means you can work with me from Doha, Beirut or wherever life has taken you, in the language you feel most yourself in.</p>
+      <dl class="creds">
+        <div><dt>Profession</dt><dd>Licensed clinical psychologist, psycho-oncologist</dd></div>
+        <div><dt>Approach</dt><dd>Existential Analysis and Logotherapy</dd></div>
+        <div><dt>Experience</dt><dd>11 years of practice</dd></div>
+        <div><dt>Languages</dt><dd>English, Arabic, French</dd></div>
+        <div><dt>Sessions</dt><dd>Online, booked via WhatsApp</dd></div>
+        <div><dt>Education</dt><dd>MA in Clinical Psychology, USEK</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="training">
+  <div class="wrap">
+    <h2>Training and experience</h2>
+    <p class="lead">Clinical psychology at USEK and Fribourg, advanced training in Existential Analysis, and more than a decade of work across schools, universities, hospitals, NGOs and online practice.</p>
+    <div class="tx">
+      <div>
+        <h3>Education</h3>
+        <ul class="tl" id="edu"></ul>
+        <h3>Certificates</h3>
+        <ul class="tl" id="cert"></ul>
+      </div>
+      <div>
+        <h3>Experience</h3>
+        <ul class="tl" id="exp"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="services">
+  <div class="wrap">
+    <h2>What we can work on</h2>
+    <p class="lead">People often come to me at a turning point, or when something feels heavy without a clear name.</p>
+    <ul class="svcs" id="svcs"></ul>
+  </div>
+</section>
+
+<section class="band deep" id="approach">
+  <div class="wrap">
+    <h2>Existential Analysis and Logotherapy</h2>
+    <p class="lead">Existential therapy doesn't hand you a script. It helps you look honestly at your situation, your freedom and your limits, so you can live more deliberately and with less fear. Where it helps, I draw on CBT, ACT and trauma-focused methods such as Narrative Exposure Therapy.</p>
+    <blockquote class="q">“Existence means being addressed by life and responding to it freely and responsibly.”<cite>Alfred Längle, founder of Existential Analysis</cite></blockquote>
+    <ol class="steps" id="steps"></ol>
+    <p class="values">Confidential, non-judgemental, and respectful of your culture, faith and story.</p>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap faq">
+    <div><h2>Questions people often ask</h2><p class="lead">Anything else? Send Yara a WhatsApp message.</p></div>
+    <div id="faqs"></div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Book a session</h2>
+      <p class="lead">All bookings happen on WhatsApp. Send a short message with your preferred language and a few times that suit you, and Yara will reply personally.</p>
+      <ul class="info">
+        <li><b>WhatsApp</b><span id="wa-num"></span></li>
+        <li><b>Sessions</b>Online, by secure video call</li>
+        <li><b>Languages</b>English, Arabic, French</li>
+        <li><b>Email</b>contact@yaramerheb.com <span class="ph">to set up</span></li>
+      </ul>
+    </div>
+    <div class="wa-card">
+      <svg class="wa-big" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-i"/></svg>
+      <h3>Message Yara on WhatsApp</h3>
+      <p>Tap below to open a chat. A short greeting is already written for you; change it as you like.</p>
+      <blockquote id="wa-msg"></blockquote>
+      <a class="btn" data-wa href="#contact" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-i"/></svg>Open WhatsApp</a>
+      <p class="crisis">If you are in immediate danger or thinking of harming yourself, please don't wait for a reply. Contact your local emergency services (999 in Qatar, 112 in Lebanon) or go to the nearest emergency department.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <span>© <span id="yr"></span> Yara Merheb · Psychologist · yaramerheb.com</span>
+    <span>Privacy policy · Terms (to add)</span>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa href="#contact" target="_blank" rel="noopener" aria-label="Chat with Yara on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-i"/></svg><span>WhatsApp</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa-i" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9 1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></symbol></svg>
+
+<script>
+{
+/* WhatsApp settings: Yara's number (country code, digits only). Later this can point to a redirect route instead. */
+const WHATSAPP={number:'96178760403',display:'+961 78 760 403',message:'Hello Yara, I found your website and would like to book an online session.'};
+const waUrl=`https://wa.me/${WHATSAPP.number}?text=${encodeURIComponent(WHATSAPP.message)}`;
+document.querySelectorAll('[data-wa]').forEach(a=>a.href=waUrl);
+document.getElementById('wa-num').textContent=WHATSAPP.display;
+document.getElementById('wa-msg').textContent=`“${WHATSAPP.message}”`;
+
+const ic={
+  mind:'<path d="M12 3a7 7 0 0 0-7 7c0 2.6 1.4 4 2 5v4h8v-3h2a2 2 0 0 0 2-2v-2l2-1-2-3a7 7 0 0 0-7-5Z"/>',
+  compass:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5Z"/>',
+  path:'<path d="M5 20c2-5 12-4 12-9s-6-4-6-7"/><circle cx="11" cy="4" r="1.5"/><circle cx="5" cy="20" r="1.5"/>',
+  people:'<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5"/>',
+  leaf:'<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l8-8"/>',
+  shield:'<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6Z"/>',
+  heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>'
+};
+const svcs=[
+  ['mind','Anxiety and uncertainty','Worry about the future, decisions you can\'t settle, or a restless sense that something is off.'],
+  ['compass','Meaning and direction','Feeling stuck, empty or unsure what you want, even when life looks fine from the outside.'],
+  ['shield','Trauma and PTSD','Making sense of overwhelming experiences, with trauma-focused care that goes at a safe pace.'],
+  ['heart','Cancer and serious illness','Psycho-oncology support through diagnosis, treatment and after, for patients and the people close to them.'],
+  ['path','Life transitions and expat life','Moving countries, career changes, new roles or endings, and the identity questions they bring.'],
+  ['leaf','Grief and loss','Living with the loss of a person, a place, a plan or a version of yourself.']
+];
+const edu=[['Advanced Diploma in Existential Analysis and Logotherapy','Center for Existential Analysis and Logotherapy (CEAL); theoretical training completed with 98/100','2022 to present'],['MA in Clinical Psychology','Holy Spirit University of Kaslik (USEK), Lebanon','2019 to 2021'],['Exchange semester, Clinical Psychology','Université de Fribourg, Switzerland','2018'],['BA in Clinical Psychology','Holy Spirit University of Kaslik (USEK), Lebanon','2016 to 2018']];
+const cert=[['Integrating CBT and Mindfulness','Beck Institute','2022'],['CBT for Personality Disorders','Beck Institute','2022'],['Practicum in Narrative Exposure Therapy','NET Institute','2022'],['Introduction to Dialectical Behaviour Therapy','GreenWood Mentors','2022'],['Diploma in Cognitive Behavioural Therapy','Lebanese Psychological Training Center','2021'],['Psychological First Aid','Johns Hopkins University','2021'],['Trauma and PTSD-focused therapy','Holy Spirit University of Kaslik (USEK)','2020'],['Acceptance and Commitment Therapy','Psychwire','2019'],['Psycho-oncology and psychosocial support in oncology','PACE training','2018 to 2019']];
+const exp=[['School counsellor','Lebanese School of Qatar, Doha','2024 to present'],['Clinical psychologist (online)','Shezlong','2022 to present'],['University counsellor','Holy Spirit University of Kaslik (USEK)','2022 to 2024'],['Clinical psychologist (volunteer)','Al Najat Village, Lebanon: refugees, at-risk youth, Beirut blast survivors','2017 to 2022'],['Health outreach worker','Caritas Lebanon','2021 to 2022'],['Clinical psychologist (volunteer)','Red Oak Recovery, Beirut','2020 to 2021'],['Special needs assistant','Lycée Franco-Libanais Verdun','2018 to 2020'],['Health psychology internship','Hôpital André Grégoire, Montreuil, France','2018'],['Applied behaviour analysis','Dr. Georges Chdid, Jounieh','2017 to 2018'],['Clinical psychology internship','Couvent de la Mère de Dieu, Ajaltoun','2017']];
+const tl=a=>a.map(([t,o,d])=>`<li><span class="d">${d}</span><div><b>${t}</b><span>${o}</span></div></li>`).join('');
+document.getElementById('edu').innerHTML=tl(edu);document.getElementById('cert').innerHTML=tl(cert);document.getElementById('exp').innerHTML=tl(exp);
+const steps=[
+  ['Reach out on WhatsApp','Send a short message with your preferred language and some times that work for you.'],
+  ['A first session online','We meet by video and talk about what brings you, at your pace and without pressure.'],
+  ['Exploring together','In regular sessions we look at your experience, your choices and what matters to you.'],
+  ['Living it','Insight turns into change in how you relate to yourself, to others and to your life.']
+];
+const faqs=[
+  ['What is Existential Analysis?','Existential Analysis and Logotherapy, rooted in the work of Viktor Frankl and developed further by Alfred Längle, is a reflective, conversational form of therapy that looks at the big questions underneath everyday struggles: freedom and responsibility, meaning, relationships, change and mortality. Rather than applying a fixed technique, it helps you understand your own way of being in the world and make choices that feel truly yours.'],
+  ['How do I book a session?','Send Yara a WhatsApp message using any button on this page. She will reply personally to agree a time.'],
+  ['Are sessions online?','Yes, all sessions are online by secure video call, so you can join from home, the office or wherever you are.'],
+  ['Which languages do you work in?','English, Arabic and French. Choose whichever feels most natural to you.'],
+  ['Is therapy confidential?','Yes. What you share stays private, within the limits of professional ethics, for example where someone is at serious risk. These limits are explained at the start.'],
+  ['What are the fees?','Please ask on WhatsApp for current session fees.']
+];
+document.getElementById('svcs').innerHTML=svcs.map(([i,t,d])=>`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
+document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
+document.getElementById('faqs').innerHTML=faqs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+<script>
+{
+const root=document.documentElement,body=document.body;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* fixed direction: sage light */
+const setDir=d=>{root.dataset.dir=d;tone()};
+/* split hero title into rising words */
+const h1=document.querySelector('.hero h1');
+h1.innerHTML=h1.textContent.trim().split(/\s+/).map((w,i)=>`<span class="w"><span style="--i:${i}">${w}</span></span>`).join(' ');
+/* scroll reveal with stagger */
+const groups=['#about h2','#about .lead','#about p:not(.lead)','.creds>div','#training h2','#training .lead','.tl li','#services h2','#services .lead','.svcs li','#approach h2','#approach .lead','.q','.values','#faq h2','#faq .lead','details','#contact h2','#contact .lead','.info li','.wa-card','.portrait'];
+const items=document.querySelectorAll(groups.join(','));
+items.forEach(el=>{el.classList.add('rv');const sib=[...el.parentElement.children].filter(c=>c.matches(groups.join(',')));el.style.setProperty('--k',Math.min(sib.indexOf(el),8))});
+document.querySelectorAll('.steps li').forEach((li,i)=>li.style.setProperty('--k',i));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.12});
+items.forEach(el=>io.observe(el));
+const stepsEl=document.querySelector('.steps');if(stepsEl)io.observe(stepsEl);
+/* count up */
+const cnt=document.querySelector('.count');
+if(cnt&&!reduce){const to=+cnt.dataset.to;let t0=null;cnt.textContent='0';
+  setTimeout(()=>requestAnimationFrame(function f(t){t0??=t;const p=Math.min((t-t0)/1400,1);cnt.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}),1000)}
+/* active nav, progress, header, parallax */
+const links=[...document.querySelectorAll('.nav ul a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const prog=document.querySelector('.prog'),px=[...document.querySelectorAll('.px')],hero=document.querySelector('.hero-band');
+let ticking=false;
+const onScroll=()=>{ticking=false;const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  prog.style.transform=`scaleX(${max>0?y/max:0})`;body.classList.toggle('scrolled',y>20);
+  const mid=y+innerHeight*.35;let cur=null;secs.forEach(s=>{if(s.offsetTop<=mid)cur=s});
+  links.forEach(a=>a.classList.toggle('on',cur&&a.getAttribute('href')==='#'+cur.id));
+  if(!reduce&&y<innerHeight*1.4){const m=root.dataset.dir==='c'?1.6:1;px.forEach(p=>p.style.transform=`translateY(${(y*parseFloat(p.dataset.s)*m).toFixed(1)}px)`)}
+  tone()};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+/* direction B: page colour melts from section to section */
+const tones={home:'#f2f3ea',about:'#e9eddc',training:'#f2f3ea',services:'#e4e9d4',approach:'#dfe6cc',faq:'#eef0e3',contact:'#e7ebdb'};
+const allSecs=[...document.querySelectorAll('main section[id]')];
+function tone(){if(root.dataset.dir!=='b'){body.style.backgroundColor='';return}
+  const mid=scrollY+innerHeight*.5;let cur=allSecs[0];allSecs.forEach(s=>{if(s.offsetTop<=mid)cur=s});body.style.backgroundColor=tones[cur.id]||''}
+/* cursor glow over the hero (direction C) */
+const glow=document.querySelector('.glow');
+hero.addEventListener('pointermove',e=>{glow.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;body.classList.add('inhero')});
+hero.addEventListener('pointerleave',()=>body.classList.remove('inhero'));
+/* menu clicks: veil transition, jump, then replay the section's entrance */
+const veil=document.querySelector('.veil'),veilTxt=veil.firstElementChild;
+const names={top:'Welcome',home:'Welcome',about:'About Yara',training:'Training and experience',services:'How I help',approach:'My approach',faq:'Questions',contact:'Book a session'};
+let busy=false,px0=innerWidth/2,py0=innerHeight/2;
+const E='cubic-bezier(.7,0,.3,1)';
+/* a different transition for each section: [in keyframes, out keyframes, background] */
+const fx={
+  about:()=>[[{clipPath:`circle(0px at ${px0}px ${py0}px)`},{clipPath:`circle(150vmax at ${px0}px ${py0}px)`}],[{clipPath:'circle(150vmax at 50% 50%)'},{clipPath:'circle(0px at 50% 50%)'}],'#55633f'],
+  training:()=>[[{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],[{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 0 0 100%)'}],'#6b7a4b'],
+  services:()=>[[{clipPath:'inset(50% 0 50% 0)'},{clipPath:'inset(0 0 0 0)'}],[{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 50% 0 50%)'}],'#7d8a55'],
+  approach:()=>[[{transform:'translateY(-100%)'},{transform:'none'}],[{transform:'none'},{transform:'translateY(100%)'}],'#3f4a32'],
+  faq:()=>[[{opacity:0,backdropFilter:'blur(0px)'},{opacity:1,backdropFilter:'blur(14px)'}],[{opacity:1,filter:'blur(0px)'},{opacity:0,filter:'blur(12px)'}],'rgba(85,99,63,.94)'],
+  contact:()=>[[{clipPath:'polygon(50% 50%,50% 50%,50% 50%,50% 50%)'},{clipPath:'polygon(50% -60%,160% 50%,50% 160%,-60% 50%)'}],[{clipPath:'polygon(50% -60%,160% 50%,50% 160%,-60% 50%)'},{clipPath:'polygon(50% 50%,50% 50%,50% 50%,50% 50%)'}],'#4a5737'],
+  top:()=>[[{transform:'translateY(100%)'},{transform:'none'}],[{transform:'none'},{transform:'translateY(-100%)'}],'#55633f']
+};
+document.addEventListener('pointerdown',e=>{px0=e.clientX;py0=e.clientY},true);
+const go=async id=>{const t=document.getElementById(id);if(!t||busy)return;
+  const y=id==='top'?0:t.getBoundingClientRect().top+scrollY-(document.querySelector('header').offsetHeight-2);
+  if(reduce){scrollTo(0,y);return}
+  busy=true;const [kin,kout,bg]=(fx[id]||fx.top)();
+  veilTxt.textContent=names[id]||'';veil.style.background=bg;veil.style.visibility='visible';veil.style.transform='none';
+  const tin=veil.animate(kin,{duration:650,easing:E,fill:'forwards'});
+  veilTxt.animate([{opacity:0,transform:'translateY(24px)',letterSpacing:'.06em'},{opacity:1,transform:'none',letterSpacing:'0'}],{duration:600,delay:250,easing:'cubic-bezier(.2,.7,.2,1)',fill:'forwards'});
+  await tin.finished;
+  const sec=id==='top'?document.querySelector('.hero-band'):t;
+  sec.classList.add('replay');sec.querySelectorAll('.rv,.steps').forEach(e=>e.classList.remove('in'));
+  scrollTo(0,y);onScroll();
+  await new Promise(r=>setTimeout(r,380));
+  sec.classList.remove('replay');requestAnimationFrame(()=>sec.querySelectorAll('.rv,.steps').forEach(e=>e.classList.add('in')));
+  veilTxt.animate([{opacity:1},{opacity:0}],{duration:250,fill:'forwards'});
+  const tout=veil.animate(kout,{duration:750,easing:E,fill:'forwards'});
+  await tout.finished;veil.getAnimations().forEach(a=>a.cancel());veilTxt.getAnimations().forEach(a=>a.cancel());
+  veil.style.visibility='hidden';busy=false};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.hasAttribute('data-wa'))return;const id=a.getAttribute('href').slice(1);if(!id)return;e.preventDefault();go(id)});
+setDir('b');onScroll();
+}
+</script>
+</body>
+</html>
