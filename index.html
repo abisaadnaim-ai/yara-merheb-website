@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yara Merheb, Clinical Psychologist</title>
-<meta name="description" content="Yara Merheb, licensed clinical psychologist and psycho-oncologist in Doha, offering Existential Analysis therapy online in English, Arabic and French. 11 years of practice. Book on WhatsApp.">
+<meta name="description" content="Yara Merheb, clinical psychologist with an existential and humanistic approach (Existential Analysis and Logotherapy). Online sessions in English, Arabic and French. Science guides my practice. Humanity gives it meaning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
@@ -162,8 +162,8 @@ body.scrolled header .nav{padding-top:6px;padding-bottom:6px}
 h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
 h1 .w>span{display:inline-block;transform:translateY(105%);animation:up 1s var(--ease) forwards;animation-delay:calc(var(--i)*70ms + .15s)}
 @keyframes up{to{transform:none}}
-.hero .lead,.hero .acts,.hero .facts{opacity:0;animation:fade 1s var(--ease) forwards}
-.hero .lead{animation-delay:.7s}.hero .acts{animation-delay:.85s}.hero .facts{animation-delay:1s}
+.hero .lead,.hero .acts,.hero .facts,.hero .hero-more,.hero-eye{opacity:0;animation:fade 1s var(--ease) forwards}
+.hero-eye{animation-delay:.05s}.hero .lead{animation-delay:.7s}.hero .hero-more{animation-delay:.8s}.hero .hero-more+.hero-more{animation-delay:.9s}.hero .acts{animation-delay:1s}.hero .facts{animation-delay:1.15s}
 @keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .arch{clip-path:inset(100% 0 0 0 round 50% 50% 0 0);animation:unveil 1.6s .2s var(--ease) forwards}
 @keyframes unveil{to{clip-path:inset(0 0 0 0 round 50% 50% 0 0)}}
@@ -212,7 +212,7 @@ html[data-dir=c] body.inhero .glow{opacity:1}
 .dirs .x{position:absolute;top:6px;right:8px;width:32px;height:32px;min-height:0;padding:0;justify-content:center;border:0;background:none;font-size:18px}
 .dirs.min .opts,.dirs.min small{display:none}.dirs.min{width:auto}.dirs.min p{margin:4px 40px 4px 4px}
 @media(max-width:600px){.dirs{bottom:max(12px,env(safe-area-inset-bottom));left:12px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.hero .lead,.hero .acts,.hero .facts{opacity:1!important;transform:none!important;filter:none!important}h1 .w>span{transform:none!important}.arch{clip-path:none!important}.steps::before,.steps li::before{transform:none!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.hero .lead,.hero .acts,.hero .facts,.hero .hero-more,.hero-eye,.hl .w>span{opacity:1!important;transform:none!important;filter:none!important}h1 .w>span{transform:none!important}.arch{clip-path:none!important}.steps::before,.steps li::before{transform:none!important}}
 html[data-dir=a]{--h1a:#c2bf93;--h1b:#a3a473;--h2a:#7f8a58;--h2b:#626d41;--h3a:#465331;--h3b:#2f3820}
 html[data-dir=b]{--h1a:#d6d6b0;--h1b:#bcc095;--h2a:#9aa66f;--h2b:#7d8a55;--h3a:#5d6b40;--h3b:#45512e}
 html[data-dir=c]{--h1a:#8a8a62;--h1b:#6c7049;--h2a:#4f5a35;--h2b:#3b4528;--h3a:#262e1a;--h3b:#171c10}
@@ -225,18 +225,64 @@ html[data-dir=c]{--h1a:#8a8a62;--h1b:#6c7049;--h2a:#4f5a35;--h2b:#3b4528;--h3a:#
 .replay .steps li::before{transition:none!important;transform:scale(0)!important}
 html{scroll-behavior:auto!important}
 .portrait.has-img{padding:0;overflow:hidden;opacity:1;background:#c8cfb0}.portrait.has-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+/* ---------- v3 content structure (Website.docx) ---------- */
+.eyebrow{font:700 13px/1.3 Karla,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin:0 0 14px}
+h1{font-size:clamp(42px,5.6vw,64px)}
+.hero-more{font-size:16.5px;color:var(--mute);max-width:58ch;margin-bottom:.8em}
+.hero .acts{margin-top:24px}
+.brand small{max-width:34ch}
+.interlude{padding-block:clamp(44px,6vw,90px);text-align:center}
+.hl{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(28px,3.6vw,46px);line-height:1.2;max-width:26ch;margin:0 auto;color:var(--olive);text-wrap:balance}
+.hl .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em}
+.hl .w>span{display:inline-block;transform:translateY(105%);opacity:0;transition:transform 1s var(--ease),opacity 1s;transition-delay:calc(var(--i)*55ms)}
+.hl.in .w>span{transform:none;opacity:1}
+.interlude::before{content:"";display:block;width:1px;height:48px;margin:0 auto 26px;background:var(--clay);transform:scaleY(0);transform-origin:50% 0;transition:transform 1.2s var(--ease)}
+.interlude.in::before{transform:none}
+.side{display:grid;gap:22px;align-content:start}
+.aside-q{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:23px;line-height:1.3;color:var(--olive);border-left:2px solid var(--sage);padding-left:16px;margin:0;max-width:30ch}
+.close{font-family:"Cormorant Garamond",serif;font-size:24px;line-height:1.3;color:var(--ink);margin-top:1.2em}
+#about dl.creds{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(28px,5vw,80px);margin-top:18px}
+.sometimes{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.2vw,27px);line-height:1.35;color:var(--olive);margin-top:1.2em}
+.q{max-width:40ch}
+.vals{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 28px}
+.vals li{border-top:1px solid var(--olive);padding:20px 0 0;position:relative}
+.vals .n{display:block;font:500 13px Karla;color:var(--clay);letter-spacing:.1em;margin-bottom:10px}
+.vals h3{font-size:25px;margin-bottom:.35em}.vals p{color:var(--mute);font-size:15.5px;margin:0}
+.vals li::after{content:"";position:absolute;left:0;top:-1px;height:3px;width:0;background:var(--olive);transition:width .6s var(--ease)}
+.vals li:hover::after{width:100%}
+.sub{margin:48px 0 0;font-size:28px}
+#expect .steps{margin-top:22px}
+.two-r{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,80px);align-items:start}
+.themes{list-style:none;margin:6px 0 0;padding:0;border-bottom:1px solid var(--line)}
+.themes li{border-top:1px solid var(--line);padding:13px 0 13px 26px;position:relative;font-size:16.5px;transition:padding .4s var(--ease),color .4s}
+.themes li::before{content:"";position:absolute;left:2px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;border:1.5px solid var(--clay);transition:background-color .4s}
+.themes li:hover{padding-left:34px;color:var(--olive)}.themes li:hover::before{background:var(--clay)}
+html[data-dir] .band.feature{background:var(--olive)!important;color:#f1f0e6;padding-block:clamp(70px,10vw,150px)}
+.feature figure{margin:0 auto;max-width:980px;text-align:center}
+.feature blockquote{margin:0;font-family:"Cormorant Garamond",serif;font-size:clamp(30px,4vw,52px);line-height:1.18;text-wrap:balance}
+.feature figcaption{margin-top:26px;font:500 14px Karla;letter-spacing:.14em;text-transform:uppercase;color:#cfd5b6}
+.feature blockquote{clip-path:inset(0 0 100% 0);transition:clip-path 1.6s var(--ease)}
+.feature.in blockquote{clip-path:inset(0 0 -10% 0)}
+.feature figcaption{opacity:0;transition:opacity 1s .9s}.feature.in figcaption{opacity:1}
+.interlude.last{padding-bottom:clamp(60px,8vw,120px)}
+#contact .lead+p,#contact .lead+p+p{max-width:52ch}
+@media(max-width:1000px){.vals{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}#about dl.creds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.cols,.two-r{grid-template-columns:minmax(0,1fr)}.side{justify-items:center}.vals{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.vals{grid-template-columns:minmax(0,1fr)}.brand small{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.hl .w>span{transform:none!important}.feature blockquote{clip-path:none!important}.feature figcaption{opacity:1!important}.interlude::before{transform:none!important}}
 </style>
 </head>
 <body>
 <div class="prog" aria-hidden="true"></div><div class="veil" aria-hidden="true"><span></span></div><div class="glow" aria-hidden="true"></div>
 <header>
   <nav class="nav" aria-label="Main">
-    <a class="brand" href="#top">Yara Merheb<small>Clinical psychologist · Existential analysis</small></a>
+    <a class="brand" href="#top">Yara Merheb<small>Science guides my practice. Humanity gives it meaning.</small></a>
     <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#philosophy">Philosophy</a></li>
+      <li><a href="#expect">What to expect</a></li>
       <li><a href="#training">Experience</a></li>
-      <li><a href="#services">How I help</a></li>
-      <li><a href="#approach">Approach</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Book</a></li>
     </ul>
@@ -248,11 +294,14 @@ html{scroll-behavior:auto!important}
 <section class="band hero-band" id="home">
   <div class="wrap hero">
     <div>
-      <h1>Room to make sense of your life, and to choose how you live it</h1>
-      <p class="lead">I'm Yara Merheb, a licensed clinical psychologist and psycho-oncologist based in Doha, with 11 years of practice. Grounded in Existential Analysis and Logotherapy, I help adults face anxiety, trauma, illness and questions of meaning. Sessions are online, in English, Arabic or French.</p>
+      <p class="eyebrow hero-eye">Yara Merheb · Clinical psychologist</p>
+      <h1>What does it mean to truly live, rather than simply exist?</h1>
+      <p class="lead">We are not always free to choose what happens to us, but within the realities of our lives, there remains a possibility to discover how we want to respond, who we want to become, and what makes our existence meaningful.</p>
+      <p class="hero-more">I believe that a human being can never be fully understood through a diagnosis, a past experience, or a moment of suffering.</p>
+      <p class="hero-more">I am Yara Merheb, a clinical psychologist with an existential and humanistic approach. My work is an invitation to explore yourself beyond your suffering, to encounter life with greater awareness, and to discover a way of living that feels genuinely your own.</p>
       <div class="acts">
         <a class="btn" data-wa href="#contact" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa-i"/></svg>Book on WhatsApp</a>
-        <a class="btn ghost" href="#approach">How I work</a>
+        <a class="btn ghost" href="#philosophy">My philosophy</a>
       </div>
       <ul class="facts">
         <li>Licensed clinical psychologist</li>
@@ -292,28 +341,108 @@ html{scroll-behavior:auto!important}
   </div>
 </section>
 
+<section class="band interlude" id="more">
+  <p class="hl">There is more to you than the things you struggle with.</p>
+</section>
+
 <section class="band paper" id="about">
   <div class="wrap two">
-    <div class="portrait has-img"><img src="portrait.jpg" alt="Portrait of Yara Merheb, clinical psychologist" width="560" height="700"></div>
+    <div class="side">
+      <div class="portrait has-img"><img src="portrait.jpg" alt="Portrait of Yara Merheb, clinical psychologist" width="560" height="700"></div>
+      <p class="aside-q">“I am interested not only in what has happened to you, but in how you experience being you.”</p>
+    </div>
     <div>
-      <h2>About Yara</h2>
-      <p class="lead">Some struggles aren't problems to fix so much as questions to live with: who am I becoming, what matters to me, how do I carry loss, freedom or uncertainty? That is the ground I work on.</p>
-      <p>I'm a licensed clinical psychologist and psycho-oncologist, trained at the Holy Spirit University of Kaslik (USEK) and the University of Fribourg, with 11 years of practical experience. My work is rooted in Existential Analysis and Logotherapy, which I have studied for three years at the Center for Existential Analysis and Logotherapy (CEAL). I also draw on CBT, ACT and trauma-focused therapy, and I have supported refugees, survivors of the Beirut blast, people living with cancer, and students. I offer a steady, unhurried space where you are met as a whole person rather than a diagnosis, and where we look together at your choices, your relationships and what gives your life meaning.</p>
-      <p>I see clients online, which means you can work with me from Doha, Beirut or wherever life has taken you, in the language you feel most yourself in.</p>
+      <p class="eyebrow">About me</p>
+      <h2>The person behind the psychologist</h2>
+      <p class="lead">I have always been curious about what it means to be human. How we experience life, how we carry our stories, how we make sense of suffering, and how we continue to search for meaning even when life feels uncertain.</p>
+      <p>What drew me to psychology was not simply the desire to understand the human mind, but the desire to understand the person behind it.</p>
+      <p>Over the years, my professional journey has brought me into contact with people from different cultures, backgrounds and circumstances. Each encounter has deepened my appreciation for the uniqueness of every human experience and reminded me that there is always more to a person than what we initially see.</p>
+      <p>My work is grounded in scientific knowledge, but also in something I consider equally essential: genuine human connection.</p>
+      <p>I believe in approaching people with curiosity rather than assumptions, compassion rather than judgment, and respect for their freedom to discover their own answers.</p>
+      <p class="close">Being a psychologist, for me, is not about having all the answers. It is about being genuinely present with another human being as they explore their own.</p>
       <dl class="creds">
         <div><dt>Profession</dt><dd>Licensed clinical psychologist, psycho-oncologist</dd></div>
         <div><dt>Approach</dt><dd>Existential Analysis and Logotherapy</dd></div>
         <div><dt>Experience</dt><dd>11 years of practice</dd></div>
         <div><dt>Languages</dt><dd>English, Arabic, French</dd></div>
-        <div><dt>Sessions</dt><dd>Online, booked via WhatsApp</dd></div>
-        <div><dt>Education</dt><dd>MA in Clinical Psychology, USEK</dd></div>
       </dl>
     </div>
   </div>
 </section>
 
-<section class="band" id="training">
+<section class="band deep" id="philosophy">
   <div class="wrap">
+    <p class="eyebrow">My philosophy</p>
+    <h2>Therapy is a human encounter</h2>
+    <div class="cols">
+      <div>
+        <p class="lead">I do not believe that every difficult emotion needs to be eliminated, that every struggle needs an immediate solution, or that healing follows a straight line.</p>
+        <p class="sometimes">Sometimes, we need to understand our pain. Sometimes, we need to learn how to carry what cannot be changed. And sometimes, we need to find the courage to change what can be.</p>
+      </div>
+      <div>
+        <p>My approach is rooted in Existential Analysis and Logotherapy, complemented by evidence-informed psychological approaches and adapted to the unique needs of each person.</p>
+        <p>Together, we explore not only what causes you distress, but also what matters to you, what makes you feel alive, what prevents you from living authentically, and what possibilities remain open to you.</p>
+        <p>The aim is not to create a life without difficulties, but to help you develop a more meaningful, conscious and authentic relationship with yourself and with life.</p>
+      </div>
+    </div>
+    <blockquote class="q">“Understanding ourselves is not about finding all the answers, but learning to live more authentically with the questions.”</blockquote>
+  </div>
+</section>
+
+<section class="band" id="values">
+  <div class="wrap">
+    <p class="eyebrow">Core values</p>
+    <h2>What guides my work</h2>
+    <ol class="vals" id="vals"></ol>
+  </div>
+</section>
+
+<section class="band paper" id="expect">
+  <div class="wrap">
+    <p class="eyebrow">What to expect</p>
+    <h2>A space where you can be yourself</h2>
+    <div class="cols">
+      <div>
+        <p class="lead">You do not need to arrive with the right words, a clear explanation of what you are experiencing, or even a specific goal.</p>
+        <p>Our sessions are a collaborative space where we can explore your experiences, emotions, relationships and inner conflicts at a pace that respects you.</p>
+        <p>I will listen, ask questions, offer perspectives, and gently challenge patterns when needed. I will not tell you who to become or how your life should look.</p>
+      </div>
+      <div>
+        <p>I believe that meaningful therapeutic work requires both compassion and honesty, both acceptance and the courage to face difficult questions.</p>
+        <p>Above all, I want our work together to help you feel more connected to yourself and more capable of making choices that genuinely belong to you.</p>
+        <p class="aside-q">“I believe that being understood is fundamentally different from being explained.”</p>
+      </div>
+    </div>
+    <h3 class="sub">How we begin</h3>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="band" id="reasons">
+  <div class="wrap two-r">
+    <div>
+      <p class="eyebrow">Reasons to seek therapy</p>
+      <h2>What brings people to therapy</h2>
+      <p class="lead">You do not have to reach a breaking point to seek psychological support.</p>
+      <p>Perhaps you are experiencing anxiety, emotional exhaustion, grief or difficulties in your relationships. Perhaps you are struggling with your identity, questioning your choices, or feeling disconnected from the life you are living.</p>
+      <p>Perhaps everything seems fine from the outside, yet something within you feels unsettled.</p>
+      <p>Whatever brings you here, your experience deserves to be understood.</p>
+      <p>Therapy can be a place not only for healing, but also for exploration, growth and a deeper understanding of what it means to live your own life.</p>
+    </div>
+    <ul class="themes" id="themes" aria-label="Common reasons people reach out"></ul>
+  </div>
+</section>
+
+<section class="band feature" id="statement">
+  <figure class="wrap">
+    <blockquote>“I believe that every human being deserves to be understood beyond what hurts them, beyond what they have experienced, and beyond what others expect them to be.”</blockquote>
+    <figcaption>Yara Merheb, my therapeutic philosophy</figcaption>
+  </figure>
+</section>
+
+<section class="band paper" id="training">
+  <div class="wrap">
+    <p class="eyebrow">Scientific integrity</p>
     <h2>Training and experience</h2>
     <p class="lead">Clinical psychology at USEK and Fribourg, advanced training in Existential Analysis, and more than a decade of work across schools, universities, hospitals, NGOs and online practice.</p>
     <div class="tx">
@@ -331,24 +460,6 @@ html{scroll-behavior:auto!important}
   </div>
 </section>
 
-<section class="band paper" id="services">
-  <div class="wrap">
-    <h2>What we can work on</h2>
-    <p class="lead">People often come to me at a turning point, or when something feels heavy without a clear name.</p>
-    <ul class="svcs" id="svcs"></ul>
-  </div>
-</section>
-
-<section class="band deep" id="approach">
-  <div class="wrap">
-    <h2>Existential Analysis and Logotherapy</h2>
-    <p class="lead">Existential therapy doesn't hand you a script. It helps you look honestly at your situation, your freedom and your limits, so you can live more deliberately and with less fear. Where it helps, I draw on CBT, ACT and trauma-focused methods such as Narrative Exposure Therapy.</p>
-    <blockquote class="q">“Existence means being addressed by life and responding to it freely and responsibly.”<cite>Alfred Längle, founder of Existential Analysis</cite></blockquote>
-    <ol class="steps" id="steps"></ol>
-    <p class="values">Confidential, non-judgemental, and respectful of your culture, faith and story.</p>
-  </div>
-</section>
-
 <section class="band" id="faq">
   <div class="wrap faq">
     <div><h2>Questions people often ask</h2><p class="lead">Anything else? Send Yara a WhatsApp message.</p></div>
@@ -359,8 +470,11 @@ html{scroll-behavior:auto!important}
 <section class="band" id="contact">
   <div class="wrap contact">
     <div>
-      <h2>Book a session</h2>
-      <p class="lead">All bookings happen on WhatsApp. Send a short message with your preferred language and a few times that suit you, and Yara will reply personally.</p>
+      <p class="eyebrow">Before booking</p>
+      <h2>Every journey begins somewhere.</h2>
+      <p class="lead">You do not need to know exactly what you are looking for before reaching out.</p>
+      <p>Sometimes, the first step is simply allowing yourself the space to explore what you have been carrying.</p>
+      <p>If my approach resonates with you, I would be glad to accompany you in that process.</p>
       <ul class="info">
         <li><b>WhatsApp</b><span id="wa-num"></span></li>
         <li><b>Sessions</b>Online, by secure video call</li>
@@ -378,11 +492,16 @@ html{scroll-behavior:auto!important}
     </div>
   </div>
 </section>
+
+<section class="band interlude last" id="closing">
+  <p class="hl">A meaningful life is not necessarily an easy life, but one in which we can recognize ourselves.</p>
+</section>
 </main>
 
 <footer class="band">
   <div class="wrap">
-    <span>© <span id="yr"></span> Yara Merheb · Psychologist · yaramerheb.com</span>
+    <span>© <span id="yr"></span> Yara Merheb · Clinical psychologist · yaramerheb.com</span>
+    <span>Science guides my practice. Humanity gives it meaning.</span>
     <span>Privacy policy · Terms (to add)</span>
   </div>
 </footer>
@@ -400,23 +519,14 @@ document.querySelectorAll('[data-wa]').forEach(a=>a.href=waUrl);
 document.getElementById('wa-num').textContent=WHATSAPP.display;
 document.getElementById('wa-msg').textContent=`“${WHATSAPP.message}”`;
 
-const ic={
-  mind:'<path d="M12 3a7 7 0 0 0-7 7c0 2.6 1.4 4 2 5v4h8v-3h2a2 2 0 0 0 2-2v-2l2-1-2-3a7 7 0 0 0-7-5Z"/>',
-  compass:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5Z"/>',
-  path:'<path d="M5 20c2-5 12-4 12-9s-6-4-6-7"/><circle cx="11" cy="4" r="1.5"/><circle cx="5" cy="20" r="1.5"/>',
-  people:'<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5"/>',
-  leaf:'<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l8-8"/>',
-  shield:'<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6Z"/>',
-  heart:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>'
-};
-const svcs=[
-  ['mind','Anxiety and uncertainty','Worry about the future, decisions you can\'t settle, or a restless sense that something is off.'],
-  ['compass','Meaning and direction','Feeling stuck, empty or unsure what you want, even when life looks fine from the outside.'],
-  ['shield','Trauma and PTSD','Making sense of overwhelming experiences, with trauma-focused care that goes at a safe pace.'],
-  ['heart','Cancer and serious illness','Psycho-oncology support through diagnosis, treatment and after, for patients and the people close to them.'],
-  ['path','Life transitions and expat life','Moving countries, career changes, new roles or endings, and the identity questions they bring.'],
-  ['leaf','Grief and loss','Living with the loss of a person, a place, a plan or a version of yourself.']
+const vals=[
+  ['Humanity','Seeing the person before the symptom.'],
+  ['Scientific integrity','Remaining committed to knowledge, professional development and ethical practice.'],
+  ['Authenticity','Helping people live according to their own values rather than others’ expectations.'],
+  ['Curiosity','Seeking to understand before interpreting or judging.'],
+  ['Freedom and meaning','Recognizing human possibilities while respecting the realities and limitations of life.']
 ];
+const themes=['Anxiety','Emotional exhaustion','Grief and loss','Relationship difficulties','Questions of identity','Questioning your choices','Feeling disconnected from your life','Living with cancer or serious illness','Trauma and difficult experiences','Life transitions and life abroad'];
 const edu=[['Advanced Diploma in Existential Analysis and Logotherapy','Center for Existential Analysis and Logotherapy (CEAL); theoretical training completed with 98/100','2022 to present'],['MA in Clinical Psychology','Holy Spirit University of Kaslik (USEK), Lebanon','2019 to 2021'],['Exchange semester, Clinical Psychology','Université de Fribourg, Switzerland','2018'],['BA in Clinical Psychology','Holy Spirit University of Kaslik (USEK), Lebanon','2016 to 2018']];
 const cert=[['Integrating CBT and Mindfulness','Beck Institute','2022'],['CBT for Personality Disorders','Beck Institute','2022'],['Practicum in Narrative Exposure Therapy','NET Institute','2022'],['Introduction to Dialectical Behaviour Therapy','GreenWood Mentors','2022'],['Diploma in Cognitive Behavioural Therapy','Lebanese Psychological Training Center','2021'],['Psychological First Aid','Johns Hopkins University','2021'],['Trauma and PTSD-focused therapy','Holy Spirit University of Kaslik (USEK)','2020'],['Acceptance and Commitment Therapy','Psychwire','2019'],['Psycho-oncology and psychosocial support in oncology','PACE training','2018 to 2019']];
 const exp=[['School counsellor','Lebanese School of Qatar, Doha','2024 to present'],['Clinical psychologist (online)','Shezlong','2022 to present'],['University counsellor','Holy Spirit University of Kaslik (USEK)','2022 to 2024'],['Clinical psychologist (volunteer)','Al Najat Village, Lebanon: refugees, at-risk youth, Beirut blast survivors','2017 to 2022'],['Health outreach worker','Caritas Lebanon','2021 to 2022'],['Clinical psychologist (volunteer)','Red Oak Recovery, Beirut','2020 to 2021'],['Special needs assistant','Lycée Franco-Libanais Verdun','2018 to 2020'],['Health psychology internship','Hôpital André Grégoire, Montreuil, France','2018'],['Applied behaviour analysis','Dr. Georges Chdid, Jounieh','2017 to 2018'],['Clinical psychology internship','Couvent de la Mère de Dieu, Ajaltoun','2017']];
@@ -436,7 +546,8 @@ const faqs=[
   ['Is therapy confidential?','Yes. What you share stays private, within the limits of professional ethics, for example where someone is at serious risk. These limits are explained at the start.'],
   ['What are the fees?','Please ask on WhatsApp for current session fees.']
 ];
-document.getElementById('svcs').innerHTML=svcs.map(([i,t,d])=>`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
+document.getElementById('vals').innerHTML=vals.map(([t,d],i)=>`<li><span class="n">0${i+1}</span><h3>${t}</h3><p>${d}</p></li>`).join('');
+document.getElementById('themes').innerHTML=themes.map(t=>`<li>${t}</li>`).join('');
 document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
 document.getElementById('faqs').innerHTML=faqs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
@@ -451,14 +562,16 @@ const setDir=d=>{root.dataset.dir=d;tone()};
 /* split hero title into rising words */
 const h1=document.querySelector('.hero h1');
 h1.innerHTML=h1.textContent.trim().split(/\s+/).map((w,i)=>`<span class="w"><span style="--i:${i}">${w}</span></span>`).join(' ');
+document.querySelectorAll('.hl').forEach(h=>{h.innerHTML=h.textContent.trim().split(/\s+/).map((w,i)=>`<span class="w"><span style="--i:${i}">${w}</span></span>`).join(' ')});
 /* scroll reveal with stagger */
-const groups=['#about h2','#about .lead','#about p:not(.lead)','.creds>div','#training h2','#training .lead','.tl li','#services h2','#services .lead','.svcs li','#approach h2','#approach .lead','.q','.values','#faq h2','#faq .lead','details','#contact h2','#contact .lead','.info li','.wa-card','.portrait'];
+const groups=['.eyebrow:not(.hero-eye)','#about h2','#about .lead','#about p:not(.lead):not(.aside-q)','.aside-q','.creds>div','#philosophy h2','#philosophy .cols>div','.q','.vals li','#values h2','#expect h2','#expect .cols>div','.sub','#reasons h2','#reasons .lead','#reasons p:not(.lead):not(.eyebrow)','.themes li','#training h2','#training .lead','.tl li','#faq h2','#faq .lead','details','#contact h2','#contact .lead','#contact p:not(.lead):not(.eyebrow):not(.crisis)','.info li','.wa-card','.portrait'];
 const items=document.querySelectorAll(groups.join(','));
 items.forEach(el=>{el.classList.add('rv');const sib=[...el.parentElement.children].filter(c=>c.matches(groups.join(',')));el.style.setProperty('--k',Math.min(sib.indexOf(el),8))});
 document.querySelectorAll('.steps li').forEach((li,i)=>li.style.setProperty('--k',i));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.12});
 items.forEach(el=>io.observe(el));
 const stepsEl=document.querySelector('.steps');if(stepsEl)io.observe(stepsEl);
+document.querySelectorAll('.hl,.interlude,.feature').forEach(el=>io.observe(el));
 /* count up */
 const cnt=document.querySelector('.count');
 if(cnt&&!reduce){const to=+cnt.dataset.to;let t0=null;cnt.textContent='0';
@@ -476,7 +589,7 @@ const onScroll=()=>{ticking=false;const y=scrollY,max=document.documentElement.s
   tone()};
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
 /* direction B: page colour melts from section to section */
-const tones={home:'#f2f3ea',about:'#e9eddc',training:'#f2f3ea',services:'#e4e9d4',approach:'#dfe6cc',faq:'#eef0e3',contact:'#e7ebdb'};
+const tones={home:'#f2f3ea',more:'#eef0e3',about:'#e9eddc',philosophy:'#dfe6cc',values:'#e4e9d4',expect:'#e9eddc',reasons:'#f2f3ea',statement:'#e4e9d4',training:'#eef0e3',faq:'#f2f3ea',contact:'#e7ebdb',closing:'#e7ebdb'};
 const allSecs=[...document.querySelectorAll('main section[id]')];
 function tone(){if(root.dataset.dir!=='b'){body.style.backgroundColor='';return}
   const mid=scrollY+innerHeight*.5;let cur=allSecs[0];allSecs.forEach(s=>{if(s.offsetTop<=mid)cur=s});body.style.backgroundColor=tones[cur.id]||''}
@@ -486,15 +599,15 @@ hero.addEventListener('pointermove',e=>{glow.style.transform=`translate(${e.clie
 hero.addEventListener('pointerleave',()=>body.classList.remove('inhero'));
 /* menu clicks: veil transition, jump, then replay the section's entrance */
 const veil=document.querySelector('.veil'),veilTxt=veil.firstElementChild;
-const names={top:'Welcome',home:'Welcome',about:'About Yara',training:'Training and experience',services:'How I help',approach:'My approach',faq:'Questions',contact:'Book a session'};
+const names={top:'Welcome',home:'Welcome',about:'About me',philosophy:'My philosophy',expect:'What to expect',training:'Training and experience',faq:'Questions',contact:'Before booking'};
 let busy=false,px0=innerWidth/2,py0=innerHeight/2;
 const E='cubic-bezier(.7,0,.3,1)';
 /* a different transition for each section: [in keyframes, out keyframes, background] */
 const fx={
   about:()=>[[{clipPath:`circle(0px at ${px0}px ${py0}px)`},{clipPath:`circle(150vmax at ${px0}px ${py0}px)`}],[{clipPath:'circle(150vmax at 50% 50%)'},{clipPath:'circle(0px at 50% 50%)'}],'#55633f'],
   training:()=>[[{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],[{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 0 0 100%)'}],'#6b7a4b'],
-  services:()=>[[{clipPath:'inset(50% 0 50% 0)'},{clipPath:'inset(0 0 0 0)'}],[{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 50% 0 50%)'}],'#7d8a55'],
-  approach:()=>[[{transform:'translateY(-100%)'},{transform:'none'}],[{transform:'none'},{transform:'translateY(100%)'}],'#3f4a32'],
+  expect:()=>[[{clipPath:'inset(50% 0 50% 0)'},{clipPath:'inset(0 0 0 0)'}],[{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 50% 0 50%)'}],'#7d8a55'],
+  philosophy:()=>[[{transform:'translateY(-100%)'},{transform:'none'}],[{transform:'none'},{transform:'translateY(100%)'}],'#3f4a32'],
   faq:()=>[[{opacity:0,backdropFilter:'blur(0px)'},{opacity:1,backdropFilter:'blur(14px)'}],[{opacity:1,filter:'blur(0px)'},{opacity:0,filter:'blur(12px)'}],'rgba(85,99,63,.94)'],
   contact:()=>[[{clipPath:'polygon(50% 50%,50% 50%,50% 50%,50% 50%)'},{clipPath:'polygon(50% -60%,160% 50%,50% 160%,-60% 50%)'}],[{clipPath:'polygon(50% -60%,160% 50%,50% 160%,-60% 50%)'},{clipPath:'polygon(50% 50%,50% 50%,50% 50%,50% 50%)'}],'#4a5737'],
   top:()=>[[{transform:'translateY(100%)'},{transform:'none'}],[{transform:'none'},{transform:'translateY(-100%)'}],'#55633f']
